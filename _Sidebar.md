@@ -1,1 +1,1 @@
-This is a exact carbon copy of the CloudBot wiki.
+This is (almost) a exact carbon copy of the CloudBot wiki.
