@@ -1,0 +1,1 @@
+This is a exact carbon copy of the CloudBot wiki.
