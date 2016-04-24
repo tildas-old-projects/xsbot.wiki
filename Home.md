@@ -1,11 +1,6 @@
-# CloudBot
+# xsBot
 
-Welcome to the wiki for Cloudbot, the open source, easy to use Python IRC bot!
-
-## Refresh
-
-Refresh (this repo) is a fork of CloudBot, which cleans up the internals of the bot a ton, and has also been migrated to Python 3.4.
-
+Welcome to the wiki for xsBot, the open source, easy to use Python bot based on [CloudBot!](https://github.com/CloudBotIRC/cloudbot)
 ## Guides
 
 Guide to writing plugins can be found at https://github.com/CloudBotIRC/CloudBot/wiki/Plugins
@@ -16,6 +11,7 @@ Guide on configuration is still TODO.
 * [Luke Rogers](http://git.io/theluke)
 * [neersighted](http://git.io/neersighted)
 * [daboross](http://git.io/dabo)
+* [xshotD](http://github.com/xshotD/)
 
 ### Thanks to
 * [rmmh](http://git.io/rmmh)
