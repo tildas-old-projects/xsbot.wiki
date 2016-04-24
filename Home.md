@@ -7,12 +7,15 @@ Guide to writing plugins can be found at https://github.com/CloudBotIRC/CloudBot
 
 Guide on configuration is still TODO.
 
-## Developers
+## Developers of Upstream
 * [Luke Rogers](http://git.io/theluke)
 * [neersighted](http://git.io/neersighted)
 * [daboross](http://git.io/dabo)
+
+## Devs of xsBot
 * [xshotD](http://github.com/xshotD/)
 
 ### Thanks to
 * [rmmh](http://git.io/rmmh)
 * [The Noodle](https://github.com/thenoodle68)
+* [xerox123official](https://github.com/xerox123official)
