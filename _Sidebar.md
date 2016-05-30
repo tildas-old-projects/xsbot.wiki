@@ -1,1 +1,1 @@
-This is (almost) a exact carbon copy of the CloudBot wiki.
+Hello! Please, I should tell you, to read this first, before reporting anything to me! Please!
