@@ -1,10 +1,6 @@
-## Official CloudBot Roadmap (April 2015)
+## Official xsBot Roadmap (Updated May 2016)
 
-### General
- - [ ] Release 1.0.9
- - [ ] Release 1.1 Bot + Plugins
- - [ ] Release 1.1 Documentation
 
-### Core
-
-### Plugins and Utils
+ - [ ] Release 1.0
+ - [ ] Get better at Python
+ - [x] Procrastinate
